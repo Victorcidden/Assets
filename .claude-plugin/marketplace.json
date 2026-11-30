@@ -1,0 +1,11 @@
+{
+  "name": "assets-marketplace",
+  "owner": {
+    "name": "Assets"
+  },
+  "metadata": {
+    "description": "Assets",
+    "version": "1.0.0"
+  },
+  "plugins": []
+}
